@@ -1,6 +1,6 @@
 /* Premium Nordic Metal visual layer – original SKALDENZORN identity retained */
 :root{--background:#080808;--surface:#101010;--text:#eee9e2;--muted:#aaa19a;--red:#a62b20;--red-light:#d34b32;--line:rgba(255,255,255,.11);--header:84px;--shadow:0 28px 80px rgba(0,0,0,.48)}
-html{scroll-behavior:smooth;scroll-padding-top:100px;background:var(--background)}body{background:var(--background);color:var(--text);font-family:Inter,system-ui,sans-serif;overflow-x:clip}a:focus-visible,button:focus-visible{outline:2px solid var(--red-light);outline-offset:4px}
+html{background:var(--background)}body{background:var(--background);color:var(--text);font-family:Inter,system-ui,sans-serif;overflow-x:clip}a:focus-visible,button:focus-visible{outline:2px solid var(--red-light);outline-offset:4px}
 .skip-link{position:fixed;top:10px;left:10px;z-index:2000;padding:12px 18px;background:#fff;color:#111;transform:translateY(-160%);font-weight:800}.skip-link:focus{transform:translateY(0)}
 .header,body>header{height:var(--header);min-height:var(--header);background:rgba(7,7,7,.9);border-bottom:1px solid rgba(211,75,50,.22);backdrop-filter:blur(18px);z-index:1000}
 .header-logo img,.header>a img,body>header>a img{width:156px;filter:drop-shadow(0 4px 18px rgba(166,43,32,.16))}
@@ -16,7 +16,7 @@ html{scroll-behavior:smooth;scroll-padding-top:100px;background:var(--background
 .footer,body>footer{border-top:1px solid rgba(211,75,50,.2);background:#050505}.legal-page section{border-color:rgba(255,255,255,.1);background:linear-gradient(145deg,#171513,#0b0b0b)}.legal-page h2{color:var(--red-light)}
 @media(max-width:900px){:root{--header:76px}.hero{min-height:760px}}
 @media(max-width:700px){:root{--header:70px}.header,body>header{padding:9px 18px}.menu-toggle{display:block}.navigation{position:absolute;top:100%;left:0;right:0;display:flex;flex-direction:column;align-items:stretch;gap:0;padding:10px 22px 18px;background:rgba(7,7,7,.98);border-bottom:1px solid rgba(211,75,50,.28);opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .2s,transform .2s,visibility .2s}.navigation.active{opacity:1;visibility:visible;transform:translateY(0)}.navigation a{padding:13px 5px;font-size:11px;border-bottom:1px solid rgba(255,255,255,.06)}.hero{min-height:740px;padding:calc(var(--header) + 70px) 20px 90px}.hero-logo{width:min(94vw,620px)}.hero h1{letter-spacing:2px}.section{padding:78px 20px}.skald-grid{grid-template-columns:1fr;gap:14px}.shop-button{width:100%;line-height:1.7}.social-links{flex-direction:column;align-items:stretch;max-width:320px;margin:auto}.social-links a{width:100%}.legal-page{width:calc(100% - 32px);padding-top:calc(var(--header) + 44px)}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 
 /* Multi-page navigation */
 .navigation a[aria-current="page"]{color:#fff;text-shadow:0 0 18px rgba(211,75,50,.55)}
